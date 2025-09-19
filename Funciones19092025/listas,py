@@ -1,0 +1,106 @@
+import random
+
+n = int(input("¿Cuántos números quieres en cada lista? "))
+
+lista1 = []
+lista2 = []
+
+for i in range(n):
+    lista1.append(random.randint(1, 100))
+    lista2.append(random.randint(1, 100))
+
+print("\nLista 1:", lista1)
+print("Lista 2:", lista2)
+
+suma1 = sum(lista1)
+suma2 = sum(lista2)
+print(f"\na) Suma lista 1: {suma1}")
+print(f"   Suma lista 2: {suma2}")
+
+if suma1 > suma2:
+    print("   La lista 1 suma más")
+elif suma2 > suma1:
+    print("   La lista 2 suma más")
+else:
+    print("   Las dos suman igual")
+
+max1 = max(lista1)
+max2 = max(lista2)
+print(f"\nb) Número más grande lista 1: {max1}")
+print(f"   Número más grande lista 2: {max2}")
+
+if max1 > max2:
+    print("   La lista 1 tiene el número más grande")
+elif max2 > max1:
+    print("   La lista 2 tiene el número más grande")
+else:
+    print("   Las dos tienen el mismo número más grande")
+
+min1 = min(lista1)
+min2 = min(lista2)
+print(f"\nc) Número más pequeño lista 1: {min1}")
+print(f"   Número más pequeño lista 2: {min2}")
+
+if min1 < min2:
+    print("   La lista 1 tiene el número más pequeño")
+elif min2 < min1:
+    print("   La lista 2 tiene el número más pequeño")
+else:
+    print("   Las dos tienen el mismo número más pequeño")
+
+todas_las_listas = lista1 + lista2
+promedio_total = sum(todas_las_listas) / len(todas_las_listas)
+print(f"\nd) Promedio de todas las listas: {promedio_total:.2f}")
+
+promedio1 = suma1 / n
+promedio2 = suma2 / n
+print(f"\ne) Promedio lista 1: {promedio1:.2f}")
+print(f"   Promedio lista 2: {promedio2:.2f}")
+
+if promedio1 > promedio_total:
+    print("   La lista 1 está arriba del promedio total")
+elif promedio1 < promedio_total:
+    print("   La lista 1 está abajo del promedio total")
+else:
+    print("   La lista 1 está igual al promedio total")
+
+if promedio2 > promedio_total:
+    print("   La lista 2 está arriba del promedio total")
+elif promedio2 < promedio_total:
+    print("   La lista 2 está abajo del promedio total")
+else:
+    print("   La lista 2 está igual al promedio total")
+
+pares1 = 0
+pares2 = 0
+
+for numero in lista1:
+    if numero % 2 == 0:
+        pares1 += 1
+
+for numero in lista2:
+    if numero % 2 == 0:
+        pares2 += 1
+
+print(f"\nf) Pares en lista 1: {pares1}")
+print(f"   Pares en lista 2: {pares2}")
+
+if pares1 > pares2:
+    print("   La lista 1 tiene más pares")
+elif pares2 > pares1:
+    print("   La lista 2 tiene más pares")
+else:
+    print("   Las dos tienen igual cantidad de pares")
+
+impares1 = n - pares1
+impares2 = n - pares2
+
+print(f"\ng) Impares en lista 1: {impares1}")
+print(f"   Impares en lista 2: {impares2}")
+
+if impares1 > impares2:
+    print("   La lista 1 tiene más impares")
+elif impares2 > impares1:
+    print("   La lista 2 tiene más impares")
+else:
+    print("   Las dos tienen igual cantidad de impares")
